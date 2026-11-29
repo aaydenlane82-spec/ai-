@@ -47758,5 +47758,13 @@
     "category": "social",
     "generated_at": "2026-11-28T21:07:13.069929",
     "priority": 14
+  },
+  {
+    "id": 5971,
+    "name": "Ai App #5971",
+    "description": "Personal AI assistant",
+    "category": "ai",
+    "generated_at": "2026-11-29T02:22:15.318337",
+    "priority": 16
   }
 ]
