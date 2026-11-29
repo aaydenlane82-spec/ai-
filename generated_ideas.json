@@ -47766,5 +47766,13 @@
     "category": "ai",
     "generated_at": "2026-11-29T02:22:15.318337",
     "priority": 16
+  },
+  {
+    "id": 5972,
+    "name": "Education App #5972",
+    "description": "Language learning tool",
+    "category": "education",
+    "generated_at": "2026-11-29T10:44:00.170943",
+    "priority": 50
   }
 ]
