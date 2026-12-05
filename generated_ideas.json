@@ -47854,5 +47854,13 @@
     "category": "sustainability",
     "generated_at": "2026-12-04T23:59:08.538164",
     "priority": 66
+  },
+  {
+    "id": 5983,
+    "name": "Ai App #5983",
+    "description": "Code reviewer",
+    "category": "ai",
+    "generated_at": "2026-12-05T06:27:39.713975",
+    "priority": 38
   }
 ]
