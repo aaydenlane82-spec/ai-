@@ -47862,5 +47862,13 @@
     "category": "ai",
     "generated_at": "2026-12-05T06:27:39.713975",
     "priority": 38
+  },
+  {
+    "id": 5984,
+    "name": "Education App #5984",
+    "description": "Adaptive learning app",
+    "category": "education",
+    "generated_at": "2026-12-05T15:50:43.136132",
+    "priority": 62
   }
 ]
