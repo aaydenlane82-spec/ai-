@@ -47958,5 +47958,13 @@
     "category": "ai",
     "generated_at": "2026-12-09T22:37:21.654900",
     "priority": 10
+  },
+  {
+    "id": 5996,
+    "name": "Education App #5996",
+    "description": "Study group coordinator",
+    "category": "education",
+    "generated_at": "2026-12-10T10:57:11.228602",
+    "priority": 48
   }
 ]
