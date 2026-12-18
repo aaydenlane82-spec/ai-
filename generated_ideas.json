@@ -48102,5 +48102,13 @@
     "category": "health",
     "generated_at": "2026-12-18T07:30:01.034671",
     "priority": 45
+  },
+  {
+    "id": 6014,
+    "name": "Ai App #6014",
+    "description": "Code reviewer",
+    "category": "ai",
+    "generated_at": "2026-12-18T14:15:03.881321",
+    "priority": 6
   }
 ]
