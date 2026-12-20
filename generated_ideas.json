@@ -48206,5 +48206,13 @@
     "category": "education",
     "generated_at": "2026-12-20T18:59:58.948441",
     "priority": 76
+  },
+  {
+    "id": 6027,
+    "name": "Education App #6027",
+    "description": "Study group coordinator",
+    "category": "education",
+    "generated_at": "2026-12-20T22:11:00.587756",
+    "priority": 38
   }
 ]
