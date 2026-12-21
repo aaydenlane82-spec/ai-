@@ -48222,5 +48222,13 @@
     "category": "productivity",
     "generated_at": "2026-12-21T01:24:30.699787",
     "priority": 66
+  },
+  {
+    "id": 6029,
+    "name": "Ai App #6029",
+    "description": "Code reviewer",
+    "category": "ai",
+    "generated_at": "2026-12-21T07:30:02.264789",
+    "priority": 38
   }
 ]
