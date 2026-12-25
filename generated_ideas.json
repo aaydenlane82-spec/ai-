@@ -48358,5 +48358,13 @@
     "category": "finance",
     "generated_at": "2026-12-25T14:24:35.925554",
     "priority": 46
+  },
+  {
+    "id": 6046,
+    "name": "Education App #6046",
+    "description": "Adaptive learning app",
+    "category": "education",
+    "generated_at": "2026-12-25T19:58:06.823713",
+    "priority": 60
   }
 ]
