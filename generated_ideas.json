@@ -48446,5 +48446,13 @@
     "category": "health",
     "generated_at": "2026-12-27T22:42:39.627165",
     "priority": 96
+  },
+  {
+    "id": 6057,
+    "name": "Education App #6057",
+    "description": "Language learning tool",
+    "category": "education",
+    "generated_at": "2026-12-28T02:30:39.315372",
+    "priority": 34
   }
 ]
