@@ -48454,5 +48454,13 @@
     "category": "education",
     "generated_at": "2026-12-28T02:30:39.315372",
     "priority": 34
+  },
+  {
+    "id": 6058,
+    "name": "Sustainability App #6058",
+    "description": "Carbon footprint tracker",
+    "category": "sustainability",
+    "generated_at": "2026-12-28T10:36:38.651994",
+    "priority": 30
   }
 ]
