@@ -48486,5 +48486,13 @@
     "category": "social",
     "generated_at": "2026-12-29T11:49:45.780348",
     "priority": 66
+  },
+  {
+    "id": 6062,
+    "name": "Ai App #6062",
+    "description": "Document analyzer",
+    "category": "ai",
+    "generated_at": "2026-12-29T19:22:30.181292",
+    "priority": 71
   }
 ]
