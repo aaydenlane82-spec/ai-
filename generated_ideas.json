@@ -48566,5 +48566,13 @@
     "category": "education",
     "generated_at": "2027-01-01T03:27:24.618769",
     "priority": 81
+  },
+  {
+    "id": 6072,
+    "name": "Education App #6072",
+    "description": "Flashcard maker",
+    "category": "education",
+    "generated_at": "2027-01-01T11:37:15.749008",
+    "priority": 55
   }
 ]
