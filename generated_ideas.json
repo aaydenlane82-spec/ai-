@@ -48574,5 +48574,13 @@
     "category": "education",
     "generated_at": "2027-01-01T11:37:15.749008",
     "priority": 55
+  },
+  {
+    "id": 6073,
+    "name": "Social App #6073",
+    "description": "Innovative app",
+    "category": "social",
+    "generated_at": "2027-01-01T19:14:04.205405",
+    "priority": 26
   }
 ]
